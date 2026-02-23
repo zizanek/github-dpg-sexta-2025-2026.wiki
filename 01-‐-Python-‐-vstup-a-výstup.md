@@ -1,5 +1,12 @@
 ## Základní principy v Pythonu
 
+## Komentáře
+
+```python
+# Toto je komentář
+print("Ahoj")  # Toto je také komentář
+```
+
 ### Výpis na obrazovku (výstup)
 
 ```python
