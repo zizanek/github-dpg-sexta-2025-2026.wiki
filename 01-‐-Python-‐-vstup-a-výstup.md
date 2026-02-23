@@ -30,11 +30,25 @@ else:
     print("Špatně!")
 ```
 
-### Podmínka s využitím generátoru náhodného čísla
+### Podmínka včetně vymazání obrazovky
 
 ```python
+import os
 
+if os.name == "nt":
+    os.system("cls")
+else:
+    os.system("clear")    
+
+tajne = 7
+tip = int(input("Tipni číslo: "))
+
+if tip == tajne:
+    print("Správně!")
+else:
+    print("Špatně!")
 ```
+
 ### Jak vymažeme výstupní obrazovku 
 ```python
 import os
