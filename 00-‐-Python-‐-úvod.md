@@ -15,4 +15,5 @@ Pro začátečníky je to ideální řešení – můžete se soustředit na sam
 Později si ukážeme i práci v klasickém vývojovém prostředí nainstalovaném v počítači. 
 
 Zatím využijeme: 
-- [Python playground - Online IDE](https://www.onlineide.pro/playground/python)
+- [Code SandBox](https://codesandbox.io/) - používali jsme pro weby - toto bude naše primární prostředí
+- [Python playground - Online IDE](https://www.onlineide.pro/playground/python) - zde lze zkoušet programy i bez přihlášení, ale nikam se nám neuloží
