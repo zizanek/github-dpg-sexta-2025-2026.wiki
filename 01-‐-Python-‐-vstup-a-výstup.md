@@ -30,6 +30,16 @@ else:
     print("Špatně!")
 ```
 
+### Jak vymažeme výstupní obrazovku 
+```python
+import os
+
+if os.name == "nt":
+    os.system("cls")
+else:
+    os.system("clear")
+```
+
 ### Podmínka včetně vymazání obrazovky
 
 ```python
@@ -49,15 +59,7 @@ else:
     print("Špatně!")
 ```
 
-### Jak vymažeme výstupní obrazovku 
-```python
-import os
 
-if os.name == "nt":
-    os.system("cls")
-else:
-    os.system("clear")
-```
 
 ```python
 xxx
