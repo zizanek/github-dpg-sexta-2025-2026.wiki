@@ -59,10 +59,26 @@ else:
     print("Špatně!")
 ```
 
-
+### Hádání tajného čísla (random) včetně vymazání obrazovky
 
 ```python
-xxx
+import os
+import random
+
+if os.name == "nt":
+    os.system("cls")
+else:
+    os.system("clear")    
+
+# tajne = 9
+tajne = random.randint(1, 3) 
+
+tip = int(input("Tipni číslo (1-10): "))
+
+if tip == tajne:
+    print("Správně!")
+else:
+    print("Špatně! Tajné číslo bylo: ", tajne)
 ```
 
 ```python
