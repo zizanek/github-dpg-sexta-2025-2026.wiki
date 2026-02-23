@@ -71,7 +71,7 @@ else:
     os.system("clear")    
 
 # tajne = 9
-tajne = random.randint(1, 3) 
+tajne = random.randint(1, 10) 
 
 tip = int(input("Tipni číslo (1-10): "))
 
