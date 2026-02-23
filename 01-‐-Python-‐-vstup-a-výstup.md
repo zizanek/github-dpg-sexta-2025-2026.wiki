@@ -35,9 +35,14 @@ else:
 ```python
 
 ```
-
+### Jak vymažeme výstupní obrazovku 
 ```python
-xxx
+import os
+
+if os.name == "nt":
+    os.system("cls")
+else:
+    os.system("clear")
 ```
 
 ```python
