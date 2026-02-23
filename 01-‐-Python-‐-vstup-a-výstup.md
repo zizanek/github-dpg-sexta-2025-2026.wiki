@@ -33,15 +33,7 @@ else:
 ### Podmínka s využitím generátoru náhodného čísla
 
 ```python
-import random
 
-tajne = random.randint(1, 10)
-tip = int(input("Tipni číslo (1–10): "))
-
-if tip == tajne:
-    print("Správně!")
-else:
-    print("Špatně! Tajné číslo bylo:", tajne)
 ```
 
 ```python
